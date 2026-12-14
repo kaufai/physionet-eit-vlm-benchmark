@@ -1,0 +1,182 @@
+[
+  {
+    "fold": 0,
+    "task": "T1A_peep_state",
+    "id": "T1A_S02_ZEEP",
+    "subject_id": 2,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: CoV_y=50.3% (dorsal 51.4%), GI=0.332, SD_RVD=6.5%.\nMechanics Alignment: VT=0.94 L, R_dyn=4.21 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.2 cmH2O.\nConclusion: ZEEP.",
+    "generated_cot": "Answer: B\nRegional Pattern: CoV_y=50.3% (dorsal 51.4%), GI=0.332, SD_RVD=6.5%.\nMechanics Alignment: VT=0.94 L, R_dyn=4.21 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.2 cmH2O.\nConclusion: High-PEEP"
+  },
+  {
+    "fold": 0,
+    "task": "T1B_dorsal_increase",
+    "id": "T1B_S02_ZEEP_to_PEEP_HIGH",
+    "subject_id": 2,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 51.4% to 52.9% (+1.6%), with CoV_y moving 50.3% -> 51.1%.\nMechanics Alignment: PEEP increased 0.2 -> 6.5 cmH2O with GI 0.332 -> 0.339.\nConclusion: Yes, dorsal recruitment occurred.",
+    "generated_cot": "Answer: A\nRegional Pattern: Dorsal share shifted from 51.1% to 51.0% (-0.1%), with CoV_y moving 50.3% -> 51.1%.\nMechanics Alignment: PEEP increased 0.2 -> 6.5 cmH2O with GI 0.332 -> 0.339.\nConclusion: No dorsal ventilation increase."
+  },
+  {
+    "fold": 0,
+    "task": "T1D_eit_flow_qc",
+    "id": "T1D_S02_ZEEP",
+    "subject_id": 2,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Lung ROI=32.9%, GI=0.332, SD_RVD=6.5%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.95.\nConclusion: High-quality synchronized EIT recording.",
+    "generated_cot": "Answer: A\nRegional Pattern: Lung ROI=32.9%, GI=0.332, SD_RVD=6.5%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.77.\nConclusion: Low EIT-flow synchrony / artifact detected."
+  },
+  {
+    "fold": 0,
+    "task": "T2A_binary_screening",
+    "id": "T2A_S02",
+    "subject_id": 2,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.332 -> High-PEEP GI=0.339; CoV_y 50.3% -> 51.1%; SD_RVD 6.5% -> 7.1%.\nMechanics Alignment: ZEEP R_dyn=4.21 -> High-PEEP 1.77 cmH2O/(L/s), EELI shift=+0.11 VT units.\nConclusion: Respiratory Risk.",
+    "generated_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.332 -> High-PEEP GI=0.339; dCoV_y=+0.8%, dSD_RVD=+0.6%.\nMechanics Alignment: ZEEP R_dyn=4.21 -> High-PEEP 1.77 cmH2O/(L/s), EELI shift=+0.11 VT units.\nConclusion"
+  },
+  {
+    "fold": 1,
+    "task": "T1A_peep_state",
+    "id": "T1A_S05_ZEEP",
+    "subject_id": 5,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: CoV_y=48.4% (dorsal 43.1%), GI=0.359, SD_RVD=7.0%.\nMechanics Alignment: VT=0.37 L, R_dyn=3.48 cmH2O/(L/s), and Panel 3 airway pressure baseline is -0.1 cmH2O.\nConclusion: ZEEP.",
+    "generated_cot": "Answer: B\nRegional Pattern: CoV_y=48.4% (dorsal 43.1%), GI=0.359, SD_RVD=7.0%.\nMechanics Alignment: VT=0.37 L, R_dyn=3.48 cmH2O/(L/s), and Panel 3 airway pressure baseline is -0.1 cmH2O.\nConclusion: High-PEEP"
+  },
+  {
+    "fold": 1,
+    "task": "T1B_dorsal_increase",
+    "id": "T1B_S05_ZEEP_to_PEEP_HIGH",
+    "subject_id": 5,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 43.1% to 46.6% (+3.5%), with CoV_y moving 48.4% -> 49.6%.\nMechanics Alignment: PEEP increased -0.1 -> 6.3 cmH2O with GI 0.359 -> 0.364.\nConclusion: Yes, dorsal recruitment occurred.",
+    "generated_cot": "Answer: A\nRegional Pattern: Dorsal share shifted from 48.5% to 47.6% (-0.9%), with CoV_y moving 48.4% -> 49.6%.\nMechanics Alignment: PEEP increased -0.1 -> 6.3 cmH2O with GI 0.359 -> 0.364.\nConclusion: No dorsal ventilation increase."
+  },
+  {
+    "fold": 1,
+    "task": "T1D_eit_flow_qc",
+    "id": "T1D_S05_ZEEP",
+    "subject_id": 5,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Lung ROI=34.5%, GI=0.359, SD_RVD=7.0%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.93.\nConclusion: High-quality synchronized EIT recording.",
+    "generated_cot": "Answer: B\nRegional Pattern: Lung ROI=34.5%, GI=0.359, SD_RVD=7.0%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.98.\nConclusion: High-quality synchronized EIT recording."
+  },
+  {
+    "fold": 1,
+    "task": "T2A_binary_screening",
+    "id": "T2A_S05",
+    "subject_id": 5,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: ZEEP GI=0.359 -> High-PEEP GI=0.364; CoV_y 48.4% -> 49.6%; SD_RVD 7.0% -> 7.5%.\nMechanics Alignment: ZEEP R_dyn=3.48 -> High-PEEP 1.72 cmH2O/(L/s), EELI shift=+0.66 VT units.\nConclusion: Healthy.",
+    "generated_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.359 -> High-PEEP GI=0.364; CoV_y 48.4% -> 49.6%; SD_RVD 7.0% -> 7.5%.\nMechanics Alignment: ZEEP R_dyn=3.48 -> High-PEEP 1.72 cmH2O/(L/s), EELI shift"
+  },
+  {
+    "fold": 2,
+    "task": "T1A_peep_state",
+    "id": "T1A_S08_ZEEP",
+    "subject_id": 8,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: CoV_y=45.1% (dorsal 37.6%), GI=0.342, SD_RVD=8.7%.\nMechanics Alignment: VT=1.98 L, R_dyn=4.54 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.4 cmH2O.\nConclusion: ZEEP.",
+    "generated_cot": "Answer: B\nRegional Pattern: CoV_y=45.1% (dorsal 37.6%), GI=0.342, SD_RVD=8.7%.\nMechanics Alignment: VT=1.98 L, R_dyn=4.54 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.4 cmH2O.\nConclusion: High-PEEP"
+  },
+  {
+    "fold": 2,
+    "task": "T1B_dorsal_increase",
+    "id": "T1B_S08_ZEEP_to_PEEP_HIGH",
+    "subject_id": 8,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 37.6% to 40.7% (+3.0%), with CoV_y moving 45.1% -> 46.0%.\nMechanics Alignment: PEEP increased 0.4 -> 3.9 cmH2O with GI 0.342 -> 0.338.\nConclusion: Yes, dorsal recruitment occurred.",
+    "generated_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 48.8% to 52.7% (+3.9%), with CoV_y moving 45.1% -> 46.0%.\nMechanics Alignment: PEEP increased 0.4 -> 3.9 cmH2O with GI 0.342 -> 0.338.\nConclusion: Yes, dorsal recruitment occurred."
+  },
+  {
+    "fold": 2,
+    "task": "T1D_eit_flow_qc",
+    "id": "T1D_S08_ZEEP",
+    "subject_id": 8,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Lung ROI=28.6%, GI=0.342, SD_RVD=8.7%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.98.\nConclusion: High-quality synchronized EIT recording.",
+    "generated_cot": "Answer: B\nRegional Pattern: Lung ROI=28.6%, GI=0.342, SD_RVD=8.7%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.99.\nConclusion: High-quality synchronized EIT recording."
+  },
+  {
+    "fold": 2,
+    "task": "T2A_binary_screening",
+    "id": "T2A_S08",
+    "subject_id": 8,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: ZEEP GI=0.342 -> High-PEEP GI=0.338; CoV_y 45.1% -> 46.0%; SD_RVD 8.7% -> 6.5%.\nMechanics Alignment: ZEEP R_dyn=4.54 -> High-PEEP 2.12 cmH2O/(L/s), EELI shift=-0.10 VT units.\nConclusion: Healthy.",
+    "generated_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.342 -> High-PEEP GI=0.338; CoV_y 45.1% -> 46.0%; SD_RVD 8.7% -> 6.5%.\nMechanics Alignment: ZEEP R_dyn=4.54 -> High-PEEP 2.12 cmH2O/(L/s), EELI shift"
+  },
+  {
+    "fold": 3,
+    "task": "T1A_peep_state",
+    "id": "T1A_S10_ZEEP",
+    "subject_id": 10,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: CoV_y=48.4% (dorsal 46.5%), GI=0.326, SD_RVD=6.3%.\nMechanics Alignment: VT=1.60 L, R_dyn=4.13 cmH2O/(L/s), and Panel 3 airway pressure baseline is -0.1 cmH2O.\nConclusion: ZEEP.",
+    "generated_cot": "Answer: A\nRegional Pattern: CoV_y=48.4% (dorsal 46.5%), GI=0.326, SD_RVD=6.3%.\nMechanics Alignment: VT=1.60 L, R_dyn=4.13 cmH2O/(L/s), and Panel 3 airway pressure baseline is -0.1 cmH2O.\nConclusion: ZEEP."
+  },
+  {
+    "fold": 3,
+    "task": "T1B_dorsal_increase",
+    "id": "T1B_S10_ZEEP_to_PEEP_HIGH",
+    "subject_id": 10,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: Dorsal share shifted from 46.5% to 45.4% (-1.2%), with CoV_y moving 48.4% -> 48.6%.\nMechanics Alignment: PEEP increased -0.1 -> 5.7 cmH2O with GI 0.326 -> 0.353.\nConclusion: No dorsal ventilation increase.",
+    "generated_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 48.6% to 50.8% (+2.2%), with CoV_y moving 48.4% -> 48.6%.\nMechanics Alignment: PEEP increased -0.1 -> 5.7 cmH2O with GI 0.326 -> 0.353.\nConclusion: Yes, dorsal recruitment occurred."
+  },
+  {
+    "fold": 3,
+    "task": "T1D_eit_flow_qc",
+    "id": "T1D_S10_ZEEP",
+    "subject_id": 10,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Lung ROI=47.5%, GI=0.326, SD_RVD=6.3%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.93.\nConclusion: High-quality synchronized EIT recording.",
+    "generated_cot": "Answer: B\nRegional Pattern: Lung ROI=47.5%, GI=0.326, SD_RVD=6.3%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.99.\nConclusion: High-quality synchronized EIT recording."
+  },
+  {
+    "fold": 3,
+    "task": "T2A_binary_screening",
+    "id": "T2A_S10",
+    "subject_id": 10,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: ZEEP GI=0.326 -> High-PEEP GI=0.353; CoV_y 48.4% -> 48.6%; SD_RVD 6.3% -> 4.5%.\nMechanics Alignment: ZEEP R_dyn=4.13 -> High-PEEP 1.35 cmH2O/(L/s), EELI shift=+0.24 VT units.\nConclusion: Healthy.",
+    "generated_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.326 -> High-PEEP GI=0.353; CoV_y 48.4% -> 48.6%; SD_RVD 6.3% -> 4.5%.\nMechanics Alignment: ZEEP R_dyn=4.13 -> High-PEEP 1.35 cmH2O/(L/s), EELI shift"
+  },
+  {
+    "fold": 4,
+    "task": "T1A_peep_state",
+    "id": "T1A_S01_ZEEP",
+    "subject_id": 1,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: CoV_y=51.8% (dorsal 52.6%), GI=0.383, SD_RVD=7.3%.\nMechanics Alignment: VT=0.88 L, R_dyn=4.04 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.1 cmH2O.\nConclusion: ZEEP.",
+    "generated_cot": "Answer: B\nRegional Pattern: CoV_y=51.8% (dorsal 52.6%), GI=0.383, SD_RVD=7.3%.\nMechanics Alignment: VT=0.88 L, R_dyn=4.04 cmH2O/(L/s), and Panel 3 airway pressure baseline is 0.1 cmH2O.\nConclusion: High-PEEP"
+  },
+  {
+    "fold": 4,
+    "task": "T1B_dorsal_increase",
+    "id": "T1B_S01_ZEEP_to_PEEP_HIGH",
+    "subject_id": 1,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 52.6% to 53.4% (+0.9%), with CoV_y moving 51.8% -> 52.2%.\nMechanics Alignment: PEEP increased 0.1 -> 6.2 cmH2O with GI 0.383 -> 0.390.\nConclusion: Yes, dorsal recruitment occurred.",
+    "generated_cot": "Answer: B\nRegional Pattern: Dorsal share shifted from 51.8% to 52.2% (+0.4%), with CoV_y moving 51.8% -> 52.2%.\nMechanics Alignment: PEEP increased 0.1 -> 6.2 cmH2O with GI 0.383 -> 0.390.\nConclusion: Yes, dorsal recruitment occurred."
+  },
+  {
+    "fold": 4,
+    "task": "T1D_eit_flow_qc",
+    "id": "T1D_S01_ZEEP",
+    "subject_id": 1,
+    "ground_truth_letter": "B",
+    "ground_truth_cot": "Answer: B\nRegional Pattern: Lung ROI=37.8%, GI=0.383, SD_RVD=7.3%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.99.\nConclusion: High-quality synchronized EIT recording.",
+    "generated_cot": "Answer: B\nRegional Pattern: Lung ROI=37.8%, GI=0.383, SD_RVD=7.3%.\nMechanics Alignment: Panel 3 EIT aeration tracks integrated flow with Pearson r=0.99.\nConclusion: High-quality synchronized EIT recording."
+  },
+  {
+    "fold": 4,
+    "task": "T2A_binary_screening",
+    "id": "T2A_S01",
+    "subject_id": 1,
+    "ground_truth_letter": "A",
+    "ground_truth_cot": "Answer: A\nRegional Pattern: ZEEP GI=0.383 -> High-PEEP GI=0.390; CoV_y 51.8% -> 52.2%; SD_RVD 7.3% -> 7.8%.\nMechanics Alignment: ZEEP R_dyn=4.04 -> High-PEEP 1.48 cmH2O/(L/s), EELI shift=+0.55 VT units.\nConclusion: Healthy.",
+    "generated_cot": "Answer: B\nRegional Pattern: ZEEP GI=0.383 -> High-PEEP GI=0.390; dCoV_y=+0.5%, dSD_RVD=+0.5%.\nMechanics Alignment: ZEEP R_dyn=4.04 -> High-PEEP 1.48 cmH2O/(L/s), EELI shift=+0.55 VT units.\nConclusion"
+  }
+]

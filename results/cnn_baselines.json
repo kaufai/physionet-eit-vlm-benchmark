@@ -1,0 +1,435 @@
+{
+  "device": "cuda",
+  "task1": {
+    "T1A_peep_state": {
+      "small_cnn": {
+        "n_samples": 158,
+        "input_shape": [
+          3,
+          32,
+          32
+        ],
+        "auroc": 0.6403,
+        "auroc_ci95": [
+          0.5451,
+          0.7329
+        ],
+        "auprc": 0.6468,
+        "accuracy": 0.6013,
+        "balanced_accuracy": 0.6013,
+        "balanced_accuracy_ci95": [
+          0.5224,
+          0.6829
+        ],
+        "macro_f1": 0.6012,
+        "sensitivity": 0.5949,
+        "specificity": 0.6076,
+        "confusion_matrix": [
+          [
+            48,
+            31
+          ],
+          [
+            32,
+            47
+          ]
+        ]
+      },
+      "resnet18": {
+        "n_samples": 158,
+        "input_shape": [
+          3,
+          32,
+          32
+        ],
+        "auroc": 0.6097,
+        "auroc_ci95": [
+          0.5206,
+          0.6969
+        ],
+        "auprc": 0.5925,
+        "accuracy": 0.538,
+        "balanced_accuracy": 0.538,
+        "balanced_accuracy_ci95": [
+          0.4605,
+          0.6203
+        ],
+        "macro_f1": 0.538,
+        "sensitivity": 0.5316,
+        "specificity": 0.5443,
+        "confusion_matrix": [
+          [
+            43,
+            36
+          ],
+          [
+            37,
+            42
+          ]
+        ]
+      }
+    },
+    "T1B_dorsal_increase": {
+      "small_cnn": {
+        "n_samples": 237,
+        "input_shape": [
+          9,
+          32,
+          32
+        ],
+        "auroc": 0.906,
+        "auroc_ci95": [
+          0.8608,
+          0.9445
+        ],
+        "auprc": 0.9655,
+        "accuracy": 0.8565,
+        "balanced_accuracy": 0.7885,
+        "balanced_accuracy_ci95": [
+          0.7205,
+          0.8505
+        ],
+        "macro_f1": 0.7988,
+        "sensitivity": 0.9218,
+        "specificity": 0.6552,
+        "confusion_matrix": [
+          [
+            38,
+            20
+          ],
+          [
+            14,
+            165
+          ]
+        ]
+      },
+      "resnet18": {
+        "n_samples": 237,
+        "input_shape": [
+          9,
+          32,
+          32
+        ],
+        "auroc": 0.8526,
+        "auroc_ci95": [
+          0.8003,
+          0.8987
+        ],
+        "auprc": 0.9493,
+        "accuracy": 0.789,
+        "balanced_accuracy": 0.6913,
+        "balanced_accuracy_ci95": [
+          0.6274,
+          0.7603
+        ],
+        "macro_f1": 0.7002,
+        "sensitivity": 0.8827,
+        "specificity": 0.5,
+        "confusion_matrix": [
+          [
+            29,
+            29
+          ],
+          [
+            21,
+            158
+          ]
+        ]
+      }
+    },
+    "T1C_sd_rvd_decrease": {
+      "small_cnn": {
+        "n_samples": 237,
+        "input_shape": [
+          9,
+          32,
+          32
+        ],
+        "auroc": 0.6078,
+        "auroc_ci95": [
+          0.5317,
+          0.6889
+        ],
+        "auprc": 0.6606,
+        "accuracy": 0.616,
+        "balanced_accuracy": 0.5888,
+        "balanced_accuracy_ci95": [
+          0.5257,
+          0.6551
+        ],
+        "macro_f1": 0.5897,
+        "sensitivity": 0.7153,
+        "specificity": 0.4624,
+        "confusion_matrix": [
+          [
+            43,
+            50
+          ],
+          [
+            41,
+            103
+          ]
+        ]
+      },
+      "resnet18": {
+        "n_samples": 237,
+        "input_shape": [
+          9,
+          32,
+          32
+        ],
+        "auroc": 0.5628,
+        "auroc_ci95": [
+          0.4906,
+          0.643
+        ],
+        "auprc": 0.6725,
+        "accuracy": 0.5738,
+        "balanced_accuracy": 0.5427,
+        "balanced_accuracy_ci95": [
+          0.4843,
+          0.6063
+        ],
+        "macro_f1": 0.5425,
+        "sensitivity": 0.6875,
+        "specificity": 0.3978,
+        "confusion_matrix": [
+          [
+            37,
+            56
+          ],
+          [
+            45,
+            99
+          ]
+        ]
+      }
+    },
+    "T1D_eit_flow_qc": {
+      "small_cnn": {
+        "n_samples": 316,
+        "input_shape": [
+          3,
+          32,
+          32
+        ],
+        "auroc": 0.6687,
+        "auroc_ci95": [
+          0.5834,
+          0.7508
+        ],
+        "auprc": 0.9296,
+        "accuracy": 0.8228,
+        "balanced_accuracy": 0.5765,
+        "balanced_accuracy_ci95": [
+          0.5102,
+          0.6444
+        ],
+        "macro_f1": 0.5812,
+        "sensitivity": 0.9091,
+        "specificity": 0.2439,
+        "confusion_matrix": [
+          [
+            10,
+            31
+          ],
+          [
+            25,
+            250
+          ]
+        ]
+      },
+      "resnet18": {
+        "n_samples": 316,
+        "input_shape": [
+          3,
+          32,
+          32
+        ],
+        "auroc": 0.7471,
+        "auroc_ci95": [
+          0.6568,
+          0.8262
+        ],
+        "auprc": 0.948,
+        "accuracy": 0.8544,
+        "balanced_accuracy": 0.6258,
+        "balanced_accuracy_ci95": [
+          0.5518,
+          0.7027
+        ],
+        "macro_f1": 0.6395,
+        "sensitivity": 0.9345,
+        "specificity": 0.3171,
+        "confusion_matrix": [
+          [
+            13,
+            28
+          ],
+          [
+            18,
+            257
+          ]
+        ]
+      }
+    }
+  },
+  "task2_binary": {
+    "small_cnn": {
+      "n_samples": 79,
+      "input_shape": [
+        12,
+        32,
+        32
+      ],
+      "auroc": 0.55,
+      "auroc_ci95": [
+        0.4193,
+        0.6952
+      ],
+      "auprc": 0.8035,
+      "accuracy": 0.6203,
+      "balanced_accuracy": 0.4814,
+      "balanced_accuracy_ci95": [
+        0.3792,
+        0.6063
+      ],
+      "macro_f1": 0.4803,
+      "sensitivity": 0.7627,
+      "specificity": 0.2,
+      "confusion_matrix": [
+        [
+          4,
+          16
+        ],
+        [
+          14,
+          45
+        ]
+      ]
+    },
+    "resnet18": {
+      "n_samples": 79,
+      "input_shape": [
+        12,
+        32,
+        32
+      ],
+      "auroc": 0.4856,
+      "auroc_ci95": [
+        0.3417,
+        0.6385
+      ],
+      "auprc": 0.779,
+      "accuracy": 0.6329,
+      "balanced_accuracy": 0.4568,
+      "balanced_accuracy_ci95": [
+        0.3773,
+        0.5536
+      ],
+      "macro_f1": 0.4446,
+      "sensitivity": 0.8136,
+      "specificity": 0.1,
+      "confusion_matrix": [
+        [
+          2,
+          18
+        ],
+        [
+          11,
+          48
+        ]
+      ]
+    }
+  },
+  "task2_4class": {
+    "small_cnn": {
+      "n_samples": 79,
+      "input_shape": [
+        12,
+        32,
+        32
+      ],
+      "accuracy": 0.1899,
+      "balanced_accuracy": 0.1895,
+      "macro_f1": 0.1878,
+      "macro_auroc_ovr": 0.5022,
+      "per_class_f1": {
+        "healthy": 0.2791,
+        "asthma": 0.1714,
+        "smoker": 0.1579,
+        "vaper": 0.1429
+      },
+      "confusion_matrix": [
+        [
+          6,
+          3,
+          4,
+          7
+        ],
+        [
+          7,
+          3,
+          5,
+          4
+        ],
+        [
+          6,
+          3,
+          3,
+          8
+        ],
+        [
+          4,
+          7,
+          6,
+          3
+        ]
+      ]
+    },
+    "resnet18": {
+      "n_samples": 79,
+      "input_shape": [
+        12,
+        32,
+        32
+      ],
+      "accuracy": 0.2025,
+      "balanced_accuracy": 0.2026,
+      "macro_f1": 0.2028,
+      "macro_auroc_ovr": 0.478,
+      "per_class_f1": {
+        "healthy": 0.1463,
+        "asthma": 0.2581,
+        "smoker": 0.1667,
+        "vaper": 0.24
+      },
+      "confusion_matrix": [
+        [
+          3,
+          1,
+          7,
+          9
+        ],
+        [
+          4,
+          4,
+          3,
+          8
+        ],
+        [
+          9,
+          1,
+          3,
+          7
+        ],
+        [
+          5,
+          6,
+          3,
+          6
+        ]
+      ]
+    }
+  }
+}

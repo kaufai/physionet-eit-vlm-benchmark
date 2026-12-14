@@ -1,0 +1,39 @@
+[project]
+name = "physionet-eit-vlm-benchmark"
+version = "0.1.0"
+description = "Multimodal Functional EIT + VLM Benchmark on PhysioNet respiratory-dataset v1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.13",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "pillow>=10.4",
+    "scikit-learn>=1.5",
+    "lightgbm>=4.5",
+    "requests>=2.32",
+    "tqdm>=4.66",
+    "torch>=2.7",
+    "torchvision>=0.22",
+]
+
+[project.optional-dependencies]
+vlm = [
+    "transformers>=4.51",
+    "accelerate>=1.5",
+    "peft>=0.15",
+    "bitsandbytes>=0.45",
+    "qwen-vl-utils>=0.0.10",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }

@@ -1,0 +1,409 @@
+{
+  "config": {
+    "base_model": "Qwen/Qwen3.5-2B",
+    "quantization": "4bit_nf4_double_quant",
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "in_proj_qkv",
+      "out_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ],
+    "epochs": 1,
+    "grad_accum": 8,
+    "lr": 0.0002,
+    "total_wall_time_s": 3202.1
+  },
+  "fold_stats": [
+    {
+      "fold": 0,
+      "n_train_examples": 343,
+      "epochs": 1,
+      "opt_steps": 43,
+      "final_loss_mean": 0.0354,
+      "train_time_s": 693.8,
+      "train_peak_vram_gb": 4.99,
+      "trainable_params": 14450688
+    },
+    {
+      "fold": 1,
+      "n_train_examples": 343,
+      "epochs": 1,
+      "opt_steps": 43,
+      "final_loss_mean": 0.0428,
+      "train_time_s": 389.3,
+      "train_peak_vram_gb": 4.983,
+      "trainable_params": 14450688
+    },
+    {
+      "fold": 2,
+      "n_train_examples": 343,
+      "epochs": 1,
+      "opt_steps": 43,
+      "final_loss_mean": 0.0331,
+      "train_time_s": 377.3,
+      "train_peak_vram_gb": 4.986,
+      "trainable_params": 14450688
+    },
+    {
+      "fold": 3,
+      "n_train_examples": 343,
+      "epochs": 1,
+      "opt_steps": 43,
+      "final_loss_mean": 0.0309,
+      "train_time_s": 377.5,
+      "train_peak_vram_gb": 4.986,
+      "trainable_params": 14450688
+    },
+    {
+      "fold": 4,
+      "n_train_examples": 344,
+      "epochs": 1,
+      "opt_steps": 43,
+      "final_loss_mean": 0.0394,
+      "train_time_s": 378.4,
+      "train_peak_vram_gb": 4.99,
+      "trainable_params": 14450688
+    }
+  ],
+  "eval_note": "BPE-aligned exact choice scoring ('Answer:' -> [' A', ' B', ...]) across all 5 saved fold adapters.",
+  "eval_time_s": 595.8,
+  "metrics": {
+    "T1A_peep_state": {
+      "qlora_vlm": {
+        "n_samples": 158,
+        "auroc": 0.4956,
+        "auroc_ci95": [
+          0.4226,
+          0.5708
+        ],
+        "auprc": 0.5007,
+        "accuracy": 0.481,
+        "balanced_accuracy": 0.481,
+        "macro_f1": 0.4642,
+        "sensitivity": 0.6582,
+        "specificity": 0.3038,
+        "confusion_matrix": [
+          [
+            24,
+            55
+          ],
+          [
+            27,
+            52
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 158,
+        "auroc": 0.5216,
+        "auroc_ci95": [
+          0.4392,
+          0.6045
+        ],
+        "auprc": 0.5168,
+        "accuracy": 0.5316,
+        "balanced_accuracy": 0.5316,
+        "macro_f1": 0.531,
+        "sensitivity": 0.5696,
+        "specificity": 0.4937,
+        "confusion_matrix": [
+          [
+            39,
+            40
+          ],
+          [
+            34,
+            45
+          ]
+        ]
+      }
+    },
+    "T1B_dorsal_increase": {
+      "qlora_vlm": {
+        "n_samples": 237,
+        "auroc": 0.4517,
+        "auroc_ci95": [
+          0.3726,
+          0.5446
+        ],
+        "auprc": 0.7328,
+        "accuracy": 0.5148,
+        "balanced_accuracy": 0.4806,
+        "macro_f1": 0.4624,
+        "sensitivity": 0.5475,
+        "specificity": 0.4138,
+        "confusion_matrix": [
+          [
+            24,
+            34
+          ],
+          [
+            81,
+            98
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 237,
+        "auroc": 0.4855,
+        "auroc_ci95": [
+          0.4023,
+          0.5755
+        ],
+        "auprc": 0.7458,
+        "accuracy": 0.5063,
+        "balanced_accuracy": 0.4809,
+        "macro_f1": 0.4591,
+        "sensitivity": 0.5307,
+        "specificity": 0.431,
+        "confusion_matrix": [
+          [
+            25,
+            33
+          ],
+          [
+            84,
+            95
+          ]
+        ]
+      }
+    },
+    "T1C_sd_rvd_decrease": {
+      "qlora_vlm": {
+        "n_samples": 237,
+        "auroc": 0.6027,
+        "auroc_ci95": [
+          0.5359,
+          0.667
+        ],
+        "auprc": 0.6792,
+        "accuracy": 0.5865,
+        "balanced_accuracy": 0.5797,
+        "macro_f1": 0.5762,
+        "sensitivity": 0.6111,
+        "specificity": 0.5484,
+        "confusion_matrix": [
+          [
+            51,
+            42
+          ],
+          [
+            56,
+            88
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 237,
+        "auroc": 0.5105,
+        "auroc_ci95": [
+          0.4321,
+          0.5776
+        ],
+        "auprc": 0.6097,
+        "accuracy": 0.5232,
+        "balanced_accuracy": 0.5162,
+        "macro_f1": 0.5132,
+        "sensitivity": 0.5486,
+        "specificity": 0.4839,
+        "confusion_matrix": [
+          [
+            45,
+            48
+          ],
+          [
+            65,
+            79
+          ]
+        ]
+      }
+    },
+    "T1D_eit_flow_qc": {
+      "qlora_vlm": {
+        "n_samples": 316,
+        "auroc": 0.5026,
+        "auroc_ci95": [
+          0.4124,
+          0.5841
+        ],
+        "auprc": 0.8732,
+        "accuracy": 0.6203,
+        "balanced_accuracy": 0.512,
+        "macro_f1": 0.4755,
+        "sensitivity": 0.6582,
+        "specificity": 0.3659,
+        "confusion_matrix": [
+          [
+            15,
+            26
+          ],
+          [
+            94,
+            181
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 316,
+        "auroc": 0.4811,
+        "auroc_ci95": [
+          0.3981,
+          0.5614
+        ],
+        "auprc": 0.8762,
+        "accuracy": 0.5348,
+        "balanced_accuracy": 0.4629,
+        "macro_f1": 0.4232,
+        "sensitivity": 0.56,
+        "specificity": 0.3659,
+        "confusion_matrix": [
+          [
+            15,
+            26
+          ],
+          [
+            121,
+            154
+          ]
+        ]
+      }
+    },
+    "T2A_binary_screening": {
+      "qlora_vlm": {
+        "n_samples": 79,
+        "auroc": 0.4729,
+        "auroc_ci95": [
+          0.3415,
+          0.5967
+        ],
+        "auprc": 0.7352,
+        "accuracy": 0.6076,
+        "balanced_accuracy": 0.4729,
+        "macro_f1": 0.4723,
+        "sensitivity": 0.7458,
+        "specificity": 0.2,
+        "confusion_matrix": [
+          [
+            4,
+            16
+          ],
+          [
+            15,
+            44
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 79,
+        "auroc": 0.4712,
+        "auroc_ci95": [
+          0.3512,
+          0.5901
+        ],
+        "auprc": 0.7567,
+        "accuracy": 0.519,
+        "balanced_accuracy": 0.397,
+        "macro_f1": 0.4015,
+        "sensitivity": 0.6441,
+        "specificity": 0.15,
+        "confusion_matrix": [
+          [
+            3,
+            17
+          ],
+          [
+            21,
+            38
+          ]
+        ]
+      }
+    },
+    "T2B_4class_phenotype": {
+      "qlora_vlm": {
+        "n_samples": 79,
+        "accuracy": 0.2658,
+        "balanced_accuracy": 0.2625,
+        "macro_f1": 0.2133,
+        "macro_auroc_ovr": 0.5019,
+        "per_class_f1": {
+          "healthy": 0.2857,
+          "asthma": 0.0,
+          "smoker": 0.2069,
+          "vaper": 0.3607
+        },
+        "confusion_matrix": [
+          [
+            7,
+            0,
+            3,
+            10
+          ],
+          [
+            6,
+            0,
+            3,
+            10
+          ],
+          [
+            7,
+            0,
+            3,
+            10
+          ],
+          [
+            9,
+            0,
+            0,
+            11
+          ]
+        ]
+      },
+      "qlora_shuffled_image": {
+        "n_samples": 79,
+        "accuracy": 0.2911,
+        "balanced_accuracy": 0.2875,
+        "macro_f1": 0.2335,
+        "macro_auroc_ovr": 0.4873,
+        "per_class_f1": {
+          "healthy": 0.3529,
+          "asthma": 0.0,
+          "smoker": 0.2143,
+          "vaper": 0.3667
+        },
+        "confusion_matrix": [
+          [
+            9,
+            0,
+            1,
+            10
+          ],
+          [
+            8,
+            0,
+            2,
+            9
+          ],
+          [
+            7,
+            0,
+            3,
+            10
+          ],
+          [
+            7,
+            0,
+            2,
+            11
+          ]
+        ]
+      }
+    }
+  }
+}

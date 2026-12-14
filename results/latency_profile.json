@@ -1,0 +1,92 @@
+[
+  {
+    "config": "BF16_base",
+    "quantization": "bf16",
+    "adapter": null,
+    "gpu_name": "NVIDIA GeForce RTX 5060 Ti",
+    "load_time_s": 3.67,
+    "static_vram_gb": 4.427,
+    "workloads": {
+      "1_image_dashboard": {
+        "prompt_tokens": 610,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 153.2,
+        "ttft_ms_std": 3.2,
+        "total_latency_ms_mean": 2523.6,
+        "total_latency_ms_std": 41.4,
+        "decode_tok_per_s": 26.58,
+        "peak_vram_gb": 4.555
+      },
+      "2_image_comparison": {
+        "prompt_tokens": 1048,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 240.8,
+        "ttft_ms_std": 1.7,
+        "total_latency_ms_mean": 2606.9,
+        "total_latency_ms_std": 35.6,
+        "decode_tok_per_s": 26.63,
+        "peak_vram_gb": 4.64
+      }
+    }
+  },
+  {
+    "config": "NF4_4bit_base",
+    "quantization": "4bit",
+    "adapter": null,
+    "gpu_name": "NVIDIA GeForce RTX 5060 Ti",
+    "load_time_s": 4.7,
+    "static_vram_gb": 1.927,
+    "workloads": {
+      "1_image_dashboard": {
+        "prompt_tokens": 610,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 168.5,
+        "ttft_ms_std": 3.3,
+        "total_latency_ms_mean": 3016.2,
+        "total_latency_ms_std": 53.5,
+        "decode_tok_per_s": 22.12,
+        "peak_vram_gb": 2.045
+      },
+      "2_image_comparison": {
+        "prompt_tokens": 1048,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 256.4,
+        "ttft_ms_std": 5.9,
+        "total_latency_ms_mean": 3126.4,
+        "total_latency_ms_std": 84.6,
+        "decode_tok_per_s": 21.95,
+        "peak_vram_gb": 2.13
+      }
+    }
+  },
+  {
+    "config": "NF4_4bit_QLoRA",
+    "quantization": "4bit",
+    "adapter": "models\\qlora_adapters\\fold_0",
+    "gpu_name": "NVIDIA GeForce RTX 5060 Ti",
+    "load_time_s": 4.11,
+    "static_vram_gb": 1.985,
+    "workloads": {
+      "1_image_dashboard": {
+        "prompt_tokens": 610,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 193.9,
+        "ttft_ms_std": 7.0,
+        "total_latency_ms_mean": 4499.3,
+        "total_latency_ms_std": 36.9,
+        "decode_tok_per_s": 14.63,
+        "peak_vram_gb": 2.104
+      },
+      "2_image_comparison": {
+        "prompt_tokens": 1048,
+        "generated_tokens": 64.0,
+        "ttft_ms_mean": 296.7,
+        "ttft_ms_std": 5.4,
+        "total_latency_ms_mean": 4575.0,
+        "total_latency_ms_std": 47.0,
+        "decode_tok_per_s": 14.73,
+        "peak_vram_gb": 2.189
+      }
+    }
+  }
+]

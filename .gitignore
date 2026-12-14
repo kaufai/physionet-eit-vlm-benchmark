@@ -1,0 +1,21 @@
+# Environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Raw & large processed data
+data/raw/
+data/processed/npz/
+data/processed/dashboards/
+models/
+*.bin
+*.npz
+*.pt
+*.safetensors
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
